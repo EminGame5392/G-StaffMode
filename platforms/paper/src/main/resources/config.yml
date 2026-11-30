@@ -1,0 +1,10 @@
+# gortex | https://g-world.fun
+session-seconds: 300
+permissions: []
+messages:
+  player-only: 'Команда доступна игроку.'
+  disabled: 'Сессия персонала завершена.'
+  inactive: 'Активной сессии нет.'
+  unconfigured: 'Список временных прав пока пуст.'
+  active: 'Сессия уже активна.'
+  enabled: 'Сессия персонала открыта.'

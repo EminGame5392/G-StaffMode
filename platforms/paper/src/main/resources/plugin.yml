@@ -1,0 +1,15 @@
+# gortex | https://g-world.fun
+name: G-StaffMode
+version: '${version}'
+main: xyz.gortex.gmcplugins.staffmode.paper.StaffModePlugin
+api-version: '1.16'
+author: gortex
+depend: [G-Core]
+commands:
+  gstaff:
+    description: Временная сессия персонала
+    usage: /gstaff <on|off>
+    permission: gstaffmode.activate
+permissions:
+  gstaffmode.activate:
+    default: false
