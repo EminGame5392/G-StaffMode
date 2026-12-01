@@ -8,8 +8,10 @@ depend: [G-Core]
 commands:
   gstaff:
     description: Временная сессия персонала
-    usage: /gstaff <on|off>
-    permission: gstaffmode.activate
+    usage: /gstaff <on|off|status|force-stop игрок>
+    permission: gstaffmode.activate;gstaffmode.force-stop
 permissions:
   gstaffmode.activate:
     default: false
+  gstaffmode.force-stop:
+    default: op
