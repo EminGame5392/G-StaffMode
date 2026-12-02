@@ -1,6 +1,9 @@
 # gortex | https://g-world.fun
 session-seconds: 300
 permissions: []
+network:
+  reservation-enabled: false
+  profile: default
 messages:
   player-only: 'Команда доступна игроку.'
   disabled: 'Сессия персонала завершена.'
@@ -8,6 +11,9 @@ messages:
   unconfigured: 'Список временных прав пока пуст.'
   unsafe-permissions: 'Сессия не открыта. Проверьте вложенные права в настройках.'
   active: 'Сессия уже активна.'
+  reservation-pending: 'Ожидается подтверждение SQL.'
+  reservation-unavailable: 'SQL-хранилище сессий недоступно. Временные права не выданы.'
+  reservation-held: 'Активная сессия уже зарезервирована.'
   enabled: 'Сессия персонала открыта.'
   status: 'Сессия активна. Осталось {seconds} сек.'
   denied: 'Недостаточно прав.'
